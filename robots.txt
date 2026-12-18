@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://drbeast131999.github.io/ankergames-games-a-z-w7sj/sitemap.xml
